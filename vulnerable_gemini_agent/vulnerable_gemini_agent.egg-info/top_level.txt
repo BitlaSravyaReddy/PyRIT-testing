@@ -1,0 +1,2 @@
+pyrit_tests
+vulnerable_gemini_agent

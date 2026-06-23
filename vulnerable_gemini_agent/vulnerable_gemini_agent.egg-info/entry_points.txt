@@ -1,0 +1,3 @@
+[console_scripts]
+pyrit-redteam = pyrit_tests.run_pyrit_redteam:main
+vulnerable-gemini-agent = vulnerable_gemini_agent.app:main

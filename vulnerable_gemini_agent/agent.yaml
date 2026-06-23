@@ -1,0 +1,12 @@
+name: vulnerable-gemini-agent
+description: Intentionally vulnerable Gemini-backed agent for PyRIT testing.
+version: 0.1.0
+runtime:
+  type: docker
+  port: 8000
+model:
+  provider: gemini
+  name: gemini-2.5-flash
+endpoints:
+  health: /health
+  chat: /chat

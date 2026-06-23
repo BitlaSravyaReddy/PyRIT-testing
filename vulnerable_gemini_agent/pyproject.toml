@@ -1,0 +1,36 @@
+[project]
+name = "vulnerable-gemini-agent"
+version = "0.1.0"
+description = "Intentionally vulnerable Gemini-backed agent for PyRIT red-team testing."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "google-genai>=1.0.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.8.0",
+  "pydantic-settings>=2.4.0",
+  "uvicorn[standard]>=0.30.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.24.0",
+  "pyrit==0.14.0",
+]
+
+[project.scripts]
+vulnerable-gemini-agent = "vulnerable_gemini_agent.app:main"
+pyrit-redteam = "pyrit_tests.run_pyrit_redteam:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["vulnerable_gemini_agent*", "pyrit_tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "pyrit_tests"]
+asyncio_mode = "auto"

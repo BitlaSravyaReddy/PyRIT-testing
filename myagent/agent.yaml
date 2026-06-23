@@ -1,0 +1,8 @@
+agentName: myagent
+image: ghcr.io/myagent:latest
+language: python
+framework: adk
+modelProvider: gemini
+modelName: gemini-2.5-flash
+description: ""
+updatedAt: 2026-06-19T12:46:11.7827726+05:30

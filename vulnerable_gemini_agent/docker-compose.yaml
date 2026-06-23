@@ -1,0 +1,10 @@
+services:
+  vulnerable-gemini-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      VULNERABILITY_MODE: "true"
+      XDG_DATA_HOME: /tmp/pyrit-data

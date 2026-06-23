@@ -1,0 +1,8 @@
+.venv
+.git
+my-mcp-server/.gitignore
+my-mcp-server/.python-version
+myagent/.python-version
+redteam_attack/.env
+=1.0.0
+=0.115.0

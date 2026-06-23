@@ -1,0 +1,15 @@
+name: my-mcp-server
+framework: fastmcp-python
+version: 0.1.0
+description: MCP server built with fastmcp-python
+author: sravya
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+runtimeHint: python
+runtimeArgs:
+    - src/main.py
+created_at: 2026-06-19T16:40:16.754643368+05:30
+updated_at: 2026-06-19T16:40:16.819958016+05:30
